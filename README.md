@@ -4,6 +4,10 @@
 
 > A Rust-based Soroban smart contract for decentralized NFT access control on the Stellar network.
 
+## 🌐 Live Deployment
+This contract is successfully deployed on the Stellar **Testnet**. You can view the contract details, state, and transaction history on the Stellar Expert block explorer:
+* **Testnet Contract ID:** [`CAB4S6FWK6SRJDHTGRRJZMJ7FDI3V44DDGAGZIHRSMJX5P5UFY3SWHCF`](https://stellar.expert/explorer/testnet/contract/CAB4S6FWK6SRJDHTGRRJZMJ7FDI3V44DDGAGZIHRSMJX5P5UFY3SWHCF)
+
 ## 📖 Project Description  
 A lightweight, secure smart contract built on Stellar's Soroban platform using Rust. This project provides a decentralized access control system where user authorization is handled on-chain. It serves as a foundational layer for decentralized applications (dApps) that need to gate content, exclusive features, or real-world events based on ownership of an access credential.
 
